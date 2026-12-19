@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Brawl Stars Pro Hub — US Ranked Meta 2026</title>
-  <meta name="description" content="Independent Brawl Stars fan strategy hub for US ranked meta 2026, pro builds, gameplay clips, and curated mobile reward apps." />
+  <meta name="description" content="Independent Brawl Stars fan strategy hub for US ranked meta 2026, pro builds, gameplay clips, and curated free mobile reward apps." />
 
   <!-- Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -39,13 +39,17 @@
   <style>
     body {
       font-family: 'Outfit', sans-serif;
-      background: radial-gradient(circle at 20% 20%, #11172b 0%, #0b0e17 50%, #070a12 100%);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(59, 130, 246, 0.14), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(255, 193, 7, 0.08), transparent 35%),
+        radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.07), transparent 40%),
+        #0b0e17;
     }
     .glass {
-      background: rgba(15, 23, 42, 0.55);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(148, 163, 184, 0.2);
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.18);
     }
     .gold-gradient {
       background: linear-gradient(90deg, #ffc107 0%, #ff9800 100%);
@@ -55,7 +59,7 @@
     }
     @keyframes pulseLive {
       0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, .55); }
-      70% { box-shadow: 0 0 0 12px rgba(34, 197, 94, 0); }
+      70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
       100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
     }
     .cta-bounce {
@@ -67,47 +71,91 @@
     }
   </style>
 </head>
-<body class="text-white">
+<body class="text-white pb-20 sm:pb-0">
   <div class="min-h-screen">
     <!-- Top Navigation / Status Bar -->
-    <header class="sticky top-0 z-30 border-b border-slate-700/40 bg-midnight/75 backdrop-blur-md">
-      <div class="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:px-8 flex items-center justify-between">
-        <p class="text-sm sm:text-base font-extrabold tracking-[0.18em] text-amberGlow">BRAWL PRO HUB</p>
+    <header class="sticky top-0 z-30 border-b border-slate-700/40 bg-midnight/85 backdrop-blur-md">
+      <div class="mx-auto max-w-6xl px-4 py-3.5 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <a href="#" class="flex items-center gap-2">
+          <span class="grid h-8 w-8 place-items-center rounded-lg gold-gradient text-black font-extrabold text-sm shadow">★</span>
+          <span class="text-sm sm:text-base font-extrabold tracking-[0.14em] text-amberGlow">BRAWL PRO HUB</span>
+        </a>
         <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1.5">
-          <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 pulse-live"></span>
-          <span class="text-xs sm:text-sm text-emerald-200 font-medium">US Ranked Meta • Updated 2026</span>
+          <span class="h-2 w-2 rounded-full bg-emerald-400 pulse-live"></span>
+          <span class="text-[11px] sm:text-xs text-emerald-200 font-semibold">US Ranked Meta • Dec 2026</span>
         </div>
       </div>
     </header>
 
     <main>
       <!-- Hero Section -->
-      <section class="mx-auto max-w-6xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+      <section class="mx-auto max-w-6xl px-4 pt-8 pb-6 sm:pt-12 sm:pb-8 sm:px-6 lg:px-8">
         <div class="glass rounded-3xl p-6 sm:p-8 lg:p-10 shadow-blueGlow">
+          <div class="inline-flex items-center gap-2 rounded-full border border-amberGlow/30 bg-amberGlow/10 px-3 py-1 text-xs font-semibold text-amberGlow mb-4">
+            🇺🇸 Built for US Players • iOS &amp; Android
+          </div>
+
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
-            Master Ranked Mode &amp; Unlock Exclusive Gaming Rewards
+            Master Ranked Mode &amp; Unlock <span class="text-amberGlow">Exclusive Gaming Rewards</span>
           </h1>
           <p class="mt-4 max-w-3xl text-slateSoft text-sm sm:text-base lg:text-lg">
-            Independent fan hub featuring pro brawler builds, gameplay clips, and curated free mobile reward apps for US players on iOS &amp; Android.
+            Independent fan hub featuring verified 2026 pro brawler builds, draft cheat sheets, gameplay clips, and curated free mobile reward apps.
           </p>
 
+          <!-- Primary Hero CTA -->
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a
+              href="https://locked-content.com/?782bf04"
+              rel="noopener noreferrer"
+              class="cta-bounce inline-flex items-center justify-center rounded-xl gold-gradient px-6 py-3 text-sm sm:text-base font-extrabold text-black shadow-[0_0_20px_rgba(255,193,7,0.4)] hover:brightness-110 transition"
+            >
+              Unlock Full Guide &amp; Bonus Apps 🚀
+            </a>
+            <a
+              href="#meta-grid"
+              class="inline-flex items-center justify-center rounded-xl border border-slate-600/70 bg-slate-800/50 px-5 py-3 text-sm sm:text-base font-semibold text-slate-200 hover:border-amberGlow/50 hover:text-white transition"
+            >
+              Preview Meta Builds ↓
+            </a>
+          </div>
+
+          <!-- Stats Bar -->
+          <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="rounded-2xl border border-slate-700/60 bg-slate-900/60 px-4 py-3 text-center">
+              <p class="text-lg sm:text-xl font-extrabold text-amberGlow">S-Tier</p>
+              <p class="text-xs text-slateSoft">Dec 2026 Meta</p>
+            </div>
+            <div class="rounded-2xl border border-slate-700/60 bg-slate-900/60 px-4 py-3 text-center">
+              <p class="text-lg sm:text-xl font-extrabold text-electric">4 Builds</p>
+              <p class="text-xs text-slateSoft">Gadgets + Gears</p>
+            </div>
+            <div class="rounded-2xl border border-slate-700/60 bg-slate-900/60 px-4 py-3 text-center">
+              <p class="text-lg sm:text-xl font-extrabold text-emerald-400">6 Modes</p>
+              <p class="text-xs text-slateSoft">3v3 Draft Sheet</p>
+            </div>
+            <div class="rounded-2xl border border-slate-700/60 bg-slate-900/60 px-4 py-3 text-center">
+              <p class="text-lg sm:text-xl font-extrabold text-white">No Login</p>
+              <p class="text-xs text-slateSoft">100% Safe Guide</p>
+            </div>
+          </div>
+
           <!-- Hero Visual Banner -->
-          <div class="mt-7 overflow-hidden rounded-2xl border border-slate-600/40">
+          <div class="mt-7 overflow-hidden rounded-2xl border border-slate-600/40 bg-black">
             <img
-              src="image2.png"
-              alt="Brawl Stars hero banner"
-              class="h-52 w-full object-cover object-top sm:h-72 lg:h-80"
+              src="images/mortis.jpg"
+              alt="Brawl Stars Ranked Meta Banner"
+              class="h-56 w-full object-cover object-top sm:h-72 lg:h-80"
             />
           </div>
         </div>
       </section>
 
       <!-- Video Showcase Section -->
-      <section class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
-        <div class="glass rounded-3xl p-6 sm:p-8 shadow-blueGlow">
+      <section class="mx-auto max-w-6xl px-4 py-5 sm:px-6 lg:px-8">
+        <div class="glass rounded-3xl p-5 sm:p-8 shadow-blueGlow">
           <div class="flex items-center justify-between gap-4">
             <h2 class="text-xl sm:text-2xl font-bold">Featured Meta Gameplay &amp; Pro Tips</h2>
-            <span class="hidden sm:inline-flex rounded-full border border-electric/40 bg-electric/10 px-3 py-1 text-xs text-blue-200">Video Showcase</span>
+            <span class="hidden sm:inline-flex rounded-full border border-electric/40 bg-electric/10 px-3 py-1 text-xs text-blue-200 font-medium">Video Showcase</span>
           </div>
 
           <div class="relative mt-5 overflow-hidden rounded-2xl border border-slate-600/40 bg-black">
@@ -116,7 +164,7 @@
                 controls
                 playsinline
                 preload="metadata"
-                poster="image2.png"
+                poster="images/leon.jpg"
                 class="h-full w-full object-cover"
               >
                 <source src="gameplay.mp4.mp4" type="video/mp4" />
@@ -128,88 +176,119 @@
       </section>
 
       <!-- Top Brawlers Gallery -->
-      <section class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
-        <h2 class="text-2xl sm:text-3xl font-bold">Top Brawlers • Quick Meta Grid</h2>
-        <p class="mt-2 text-slateSoft text-sm sm:text-base">Current ranked standouts with practical tips for fast ladder impact.</p>
+      <section id="meta-grid" class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-bold">Top Brawlers • Quick Meta Grid</h2>
+            <p class="mt-1.5 text-slateSoft text-sm sm:text-base">Current ranked standouts with practical tips for fast ladder impact.</p>
+          </div>
+          <a href="#unlock-box" class="text-xs sm:text-sm font-semibold text-amberGlow hover:underline">
+            See full Gears &amp; Star Powers →
+          </a>
+        </div>
 
         <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <!-- Mortis -->
-          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300">
+          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300 flex flex-col">
             <div class="relative">
               <img src="images/mortis.jpg" alt="Mortis art" class="h-52 w-full object-cover object-top" />
-              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/90 px-2.5 py-1 text-[11px] font-semibold text-black">Mythic</span>
+              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/95 px-2.5 py-1 text-[11px] font-bold text-black shadow">Mythic</span>
             </div>
-            <div class="p-4">
+            <div class="p-4 flex-1 flex flex-col">
               <div class="flex items-center justify-between">
                 <h3 class="font-bold text-lg">Mortis</h3>
-                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2 py-1">Assassin</span>
+                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2.5 py-0.5 font-medium">Assassin</span>
               </div>
-              <p class="mt-2 text-sm text-slateSoft">Dash through side lanes and punish low-HP supports after gadget cooldowns are burned.</p>
+              <p class="mt-2 text-sm text-slateSoft flex-1">Dash through side lanes and punish low-HP supports after gadget cooldowns are burned.</p>
             </div>
           </article>
 
           <!-- Leon -->
-          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300">
+          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300 flex flex-col">
             <div class="relative">
               <img src="images/leon.jpg" alt="Leon art" class="h-52 w-full object-cover object-top" />
-              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/90 px-2.5 py-1 text-[11px] font-semibold text-black">Legendary</span>
+              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/95 px-2.5 py-1 text-[11px] font-bold text-black shadow">Legendary</span>
             </div>
-            <div class="p-4">
+            <div class="p-4 flex-1 flex flex-col">
               <div class="flex items-center justify-between">
                 <h3 class="font-bold text-lg">Leon</h3>
-                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2 py-1">Stealth DPS</span>
+                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2.5 py-0.5 font-medium">Stealth DPS</span>
               </div>
-              <p class="mt-2 text-sm text-slateSoft">Use invis timing to flank backline sharpshooters and secure objective control picks.</p>
+              <p class="mt-2 text-sm text-slateSoft flex-1">Use invis timing to flank backline sharpshooters and secure objective control picks.</p>
             </div>
           </article>
 
           <!-- Edgar -->
-          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300">
+          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300 flex flex-col">
             <div class="relative">
               <img src="images/edgar.jpg" alt="Edgar art" class="h-52 w-full object-cover object-top" />
-              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/90 px-2.5 py-1 text-[11px] font-semibold text-black">Epic</span>
+              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/95 px-2.5 py-1 text-[11px] font-bold text-black shadow">Epic</span>
             </div>
-            <div class="p-4">
+            <div class="p-4 flex-1 flex flex-col">
               <div class="flex items-center justify-between">
                 <h3 class="font-bold text-lg">Edgar</h3>
-                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2 py-1">Diver</span>
+                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2.5 py-0.5 font-medium">Diver</span>
               </div>
-              <p class="mt-2 text-sm text-slateSoft">Hold jump for high-value engagements and avoid diving into chained crowd-control zones.</p>
+              <p class="mt-2 text-sm text-slateSoft flex-1">Hold jump for high-value engagements and avoid diving into chained crowd-control zones.</p>
             </div>
           </article>
 
           <!-- Spike -->
-          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300">
+          <article class="glass rounded-2xl overflow-hidden hover:shadow-glow transition-all duration-300 flex flex-col">
             <div class="relative">
               <img src="images/spike.jpg" alt="Spike art" class="h-52 w-full object-cover object-top" />
-              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/90 px-2.5 py-1 text-[11px] font-semibold text-black">Legendary</span>
+              <span class="absolute top-3 left-3 rounded-full bg-amberGlow/95 px-2.5 py-1 text-[11px] font-bold text-black shadow">Legendary</span>
             </div>
-            <div class="p-4">
+            <div class="p-4 flex-1 flex flex-col">
               <div class="flex items-center justify-between">
                 <h3 class="font-bold text-lg">Spike</h3>
-                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2 py-1">Controller</span>
+                <span class="text-xs text-electric border border-electric/50 bg-electric/10 rounded-full px-2.5 py-0.5 font-medium">Controller</span>
               </div>
-              <p class="mt-2 text-sm text-slateSoft">Layer slow zones on choke points to force bad rotations and win late-ring control.</p>
+              <p class="mt-2 text-sm text-slateSoft flex-1">Layer slow zones on choke points to force bad rotations and win late-ring control.</p>
             </div>
           </article>
         </div>
       </section>
 
+      <!-- What's Inside Preview -->
+      <section class="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="glass rounded-2xl p-5 border border-slate-700/60">
+            <span class="text-2xl">🛡️</span>
+            <h3 class="mt-2 font-bold text-lg">Full Pro Build Breakdown</h3>
+            <p class="mt-1 text-sm text-slateSoft">Exact Gadgets, Star Powers, Gears, Hypercharges, and 2026 Buffies recommendations for every matchup.</p>
+          </div>
+          <div class="glass rounded-2xl p-5 border border-slate-700/60">
+            <span class="text-2xl">📊</span>
+            <h3 class="mt-2 font-bold text-lg">3v3 Ranked Draft Cheat Sheet</h3>
+            <p class="mt-1 text-sm text-slateSoft">Top S-Tier picks for Gem Grab, Brawl Ball, Heist, Bounty, Knockout, and Hot Zone.</p>
+          </div>
+          <div class="glass rounded-2xl p-5 border border-slate-700/60">
+            <span class="text-2xl">🎁</span>
+            <h3 class="mt-2 font-bold text-lg">US Reward Apps List</h3>
+            <p class="mt-1 text-sm text-slateSoft">Verified free mobile reward apps where US players earn gift cards by trying new games.</p>
+          </div>
+        </div>
+      </section>
+
       <!-- CTA Conversion Box -->
-      <section class="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
-        <div class="glass rounded-3xl p-6 sm:p-8 border border-amberGlow/30 shadow-glow text-center">
+      <section id="unlock-box" class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
+        <div class="glass rounded-3xl p-6 sm:p-10 border border-amberGlow/35 shadow-glow text-center">
+          <span class="inline-block rounded-full bg-emerald-500/15 border border-emerald-400/35 px-3 py-1 text-xs font-semibold text-emerald-300 mb-3">
+            Instant Access • Free Fan Guide
+          </span>
           <h2 class="text-2xl sm:text-3xl font-extrabold">Get Full Ranked Builds + Bonus Apps</h2>
 
           <div class="mt-4 flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs sm:text-sm">
-            <span class="rounded-full border border-slate-600 bg-slate-800/60 px-3 py-1.5">🇺🇸 US Players</span>
-            <span class="rounded-full border border-slate-600 bg-slate-800/60 px-3 py-1.5">📱 iOS &amp; Android</span>
-            <span class="rounded-full border border-slate-600 bg-slate-800/60 px-3 py-1.5">⚡ 1 Quick Free Step</span>
+            <span class="rounded-full border border-slate-600 bg-slate-800/70 px-3 py-1.5">🇺🇸 US Players</span>
+            <span class="rounded-full border border-slate-600 bg-slate-800/70 px-3 py-1.5">📱 iOS &amp; Android</span>
+            <span class="rounded-full border border-slate-600 bg-slate-800/70 px-3 py-1.5">⚡ 1 Quick Free Step</span>
           </div>
 
           <a
             href="https://locked-content.com/?782bf04"
             rel="noopener noreferrer"
-            class="cta-bounce mt-6 inline-flex items-center justify-center rounded-xl gold-gradient px-7 py-3.5 text-base sm:text-lg font-extrabold text-black shadow-[0_0_24px_rgba(255,193,7,0.5)] hover:brightness-110 transition"
+            class="cta-bounce mt-6 inline-flex items-center justify-center rounded-xl gold-gradient px-8 py-4 text-base sm:text-lg font-extrabold text-black shadow-[0_0_28px_rgba(255,193,7,0.5)] hover:brightness-110 transition"
           >
             Unlock Full Guide &amp; Bonus Apps 🚀
           </a>
@@ -219,22 +298,47 @@
           </p>
         </div>
       </section>
+
+      <!-- Mini FAQ -->
+      <section class="mx-auto max-w-4xl px-4 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="glass rounded-2xl p-4">
+            <h3 class="font-bold text-sm text-amberGlow">Is my game account safe?</h3>
+            <p class="mt-1 text-xs sm:text-sm text-slateSoft">Yes. We never ask for your Supercell ID, password, or player tag. This is strictly a strategy guide &amp; app list.</p>
+          </div>
+          <div class="glass rounded-2xl p-4">
+            <h3 class="font-bold text-sm text-amberGlow">How fast does it unlock?</h3>
+            <p class="mt-1 text-xs sm:text-sm text-slateSoft">Right after finishing 1 quick free step, you are redirected straight to the full 2026 Ranked Build Guide.</p>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- Footer & Legal -->
-    <footer class="border-t border-slate-700/50 mt-8">
+    <footer class="border-t border-slate-700/50 mt-6">
       <div class="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 text-center">
-        <p class="text-xs sm:text-sm text-slateSoft">
+        <p class="text-xs sm:text-sm text-slateSoft max-w-2xl mx-auto">
           Disclaimer: This is an independent fan-made guide and is not affiliated with, endorsed, or sponsored by Supercell.
         </p>
         <p class="mt-3 text-xs text-slate-500">© 2026 Brawl Pro Hub</p>
         <div class="mt-3 flex items-center justify-center gap-4 text-xs sm:text-sm">
-          <a href="#" class="text-slate-300 hover:text-amberGlow transition">Privacy Policy</a>
-          <a href="#" class="text-slate-300 hover:text-amberGlow transition">Terms of Service</a>
-          <a href="#" class="text-slate-300 hover:text-amberGlow transition">Contact</a>
+          <a href="#privacy" class="text-slate-300 hover:text-amberGlow transition">Privacy Policy</a>
+          <a href="#terms" class="text-slate-300 hover:text-amberGlow transition">Terms of Service</a>
+          <a href="#contact" class="text-slate-300 hover:text-amberGlow transition">Contact</a>
         </div>
       </div>
     </footer>
+  </div>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="fixed bottom-0 inset-x-0 z-40 sm:hidden border-t border-slate-700/60 bg-midnight/95 backdrop-blur-md px-4 py-3">
+    <a
+      href="https://locked-content.com/?782bf04"
+      rel="noopener noreferrer"
+      class="flex w-full items-center justify-center rounded-xl gold-gradient py-3 text-sm font-extrabold text-black shadow-[0_0_16px_rgba(255,193,7,0.4)]"
+    >
+      Unlock Full Guide &amp; Bonus Apps 🚀
+    </a>
   </div>
 </body>
 </html>
