@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brawl Pro Hub — Full Ranked Build Guide & US Bonus Apps (2026)</title>
+  <meta name="description" content="Complete Brawl Stars Ranked Meta 2026 guide: S-Tier brawlers, Mortis, Leon, Edgar & Spike pro builds, draft cheat sheet, essential ranked tips, and verified US bonus reward apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #070b1a;
+      --bg-card: #101730;
+      --bg-card-hover: #162044;
+      --border: rgba(255, 255, 255, 0.08);
+      --gold: #ffcc00;
+      --gold-dark: #e6a800;
+      --cyan: #00e5ff;
+      --purple: #b54bff;
+      --green: #22e58b;
+      --red: #ff4d6d;
+      --text-main: #f5f7ff;
+      --text-muted: #9aa7c7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(181, 75, 255, 0.16), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(0, 229, 255, 0.12), transparent 35%),
+        radial-gradient(circle at 50% 85%, rgba(255, 204, 0, 0.08), transparent 40%),
+        var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 26, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), #ff8800);
+      color: #111;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      box-shadow: 0 0 18px rgba(255, 204, 0, 0.35);
+    }
+
+    .brand span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 46px 0 32px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(34, 229, 139, 0.12);
+      border: 1px solid rgba(34, 229, 139, 0.35);
+      color: var(--green);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Fredoka', sans-serif;
+      line-height: 1.2;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      margin-bottom: 14px;
+      background: linear-gradient(90deg, #ffffff, var(--gold), var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .quick-stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .stat-chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      color: var(--text-main);
+    }
+
+    .stat-chip strong {
+      color: var(--gold);
+    }
+
+    /* Section */
+    section {
+      padding: 36px 0;
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.45rem, 3.2vw, 2rem);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 span {
+      color: var(--gold);
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* S-Tier Grid */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .tier-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .tier-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 204, 0, 0.45);
+    }
+
+    .tier-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .tier-name {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.2rem;
+    }
+
+    .s-badge {
+      background: linear-gradient(135deg, var(--gold), #ff8800);
+      color: #111;
+      font-weight: 700;
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    .win-rate {
+      font-size: 0.9rem;
+      color: var(--green);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .tier-card p {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .callout {
+      margin-top: 18px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(0, 229, 255, 0.08);
+      border-left: 4px solid var(--cyan);
+      font-size: 0.92rem;
+      color: #dbe8ff;
+    }
+
+    /* Brawler Build Cards */
+    .builds-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .build-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .build-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 229, 255, 0.4);
+    }
+
+    .build-banner {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.25));
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brawler-img {
+      width: 88px;
+      height: 88px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2px solid rgba(255, 204, 0, 0.5);
+      flex-shrink: 0;
+      background: #0a1026;
+    }
+
+    .brawler-meta h3 {
+      font-size: 1.45rem;
+      margin-bottom: 4px;
+    }
+
+    .role-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+
+    .tag-mythic { background: rgba(255, 77, 109, 0.18); color: #ff7a93; }
+    .tag-legendary { background: rgba(255, 204, 0, 0.18); color: var(--gold); }
+    .tag-epic { background: rgba(181, 75, 255, 0.2); color: #d396ff; }
+    .tag-role { background: rgba(0, 229, 255, 0.14); color: var(--cyan); }
+
+    .build-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+
+    .build-row {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .build-label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .build-row p {
+      color: #e4ebff;
+    }
+
+    .playstyle-box {
+      background: rgba(34, 229, 139, 0.07);
+      border: 1px solid rgba(34, 229, 139, 0.22);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.87rem;
+      color: #d8ffe9;
+    }
+
+    .playstyle-box strong {
+      color: var(--green);
+    }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 520px;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: rgba(255, 204, 0, 0.08);
+      color: var(--gold);
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td:first-child {
+      font-weight: 700;
+      color: var(--cyan);
+      white-space: nowrap;
+    }
+
+    /* Tips Grid */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .tip-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    .tip-num {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: rgba(255, 204, 0, 0.16);
+      color: var(--gold);
+      font-family: 'Fredoka', sans-serif;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .tip-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .tip-card p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* Apps Grid */
+    .apps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .app-card {
+      background: linear-gradient(160deg, var(--bg-card), #121c3e);
+      border: 1px solid rgba(255, 204, 0, 0.25);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .app-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .app-top h3 {
+      font-size: 1.3rem;
+      color: #fff;
+    }
+
+    .platform-badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 229, 255, 0.14);
+      color: var(--cyan);
+    }
+
+    .app-card ul {
+      padding-left: 18px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .app-card li strong {
+      color: #f0f4ff;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 32px;
+      padding: 28px 0 36px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    .disclaimer {
+      max-width: 720px;
+      margin: 0 auto 10px;
+      font-size: 0.8rem;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 600px) {
+      .build-banner {
+        padding: 14px;
+      }
+      .brawler-img {
+        width: 74px;
+        height: 74px;
+      }
+      .nav-links {
+        width: 100%;
+        justify-content: center;
+      }
+      .brand {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">★</span>
+        BRAWL <span>PRO HUB</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#meta">S-Tier Meta</a>
+        <a href="#builds">Pro Builds</a>
+        <a href="#draft">Draft Sheet</a>
+        <a href="#tips">Pro Tips</a>
+        <a href="#rewards">US Bonus Apps</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="pill">✅ Access Unlocked • December 2026 Edition</div>
+      <h1>Complete Ranked Build Guide &amp; US Bonus Apps</h1>
+      <p>
+        Master the December 2026 Ranked Meta with verified pro builds, draft cheat sheets by game mode,
+        essential ladder tips, and legit free reward apps for iOS &amp; Android players in the United States.
+      </p>
+      <div class="quick-stats">
+        <div class="stat-chip"><strong>4</strong> S-Tier Standouts</div>
+        <div class="stat-chip"><strong>4</strong> Full Pro Builds</div>
+        <div class="stat-chip"><strong>6</strong> Ranked 3v3 Modes</div>
+        <div class="stat-chip"><strong>🇺🇸 US</strong> Verified Reward Apps</div>
+      </div>
+    </section>
+
+    <!-- S-Tier Meta -->
+    <section id="meta">
+      <div class="section-head">
+        <h2>Top Ranked Meta <span>(S-Tier • Dec 2026)</span></h2>
+        <p>Current highest-impact picks based on real competitive match performance and win rates.</p>
+      </div>
+
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div class="tier-top">
+            <span class="tier-name">Ruby</span>
+            <span class="s-badge">S-TIER</span>
+          </div>
+          <div class="win-rate">68.3% Win Rate</div>
+          <p>Top overall win rate right now. Dominates <strong>Knockout</strong>, <strong>Gem Grab</strong>, and <strong>Hot Zone</strong>.</p>
+        </div>
+
+        <div class="tier-card">
+          <div class="tier-top">
+            <span class="tier-name">Rey</span>
+            <span class="s-badge">S-TIER</span>
+          </div>
+          <div class="win-rate">66.7% Win Rate</div>
+          <p>Elite pressure pick leading <strong>Hot Zone</strong>, <strong>Knockout</strong>, and <strong>Brawl Ball</strong>.</p>
+        </div>
+
+        <div class="tier-card">
+          <div class="tier-top">
+            <span class="tier-name">Thunder Frogs</span>
+            <span class="s-badge">S-TIER</span>
+          </div>
+          <div class="win-rate">74.54% Daily Meta</div>
+          <p>Massive ladder presence and strong carry potential in <strong>Brawl Ball</strong>, <strong>Bounty</strong>, and <strong>Knockout</strong>.</p>
+        </div>
+
+        <div class="tier-card">
+          <div class="tier-top">
+            <span class="tier-name">Vince</span>
+            <span class="s-badge">S-TIER</span>
+          </div>
+          <div class="win-rate">Flex Meta Pick</div>
+          <p>Reliable across <strong>5 of 6 modes</strong>, especially dominant in <strong>Bounty</strong> and <strong>Knockout</strong>.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>2026 Tech Note — Buffies &amp; Gears:</strong> With the introduction of permanent <strong>Buffies</strong> (upgrades for Gadgets, Star Powers, and Hypercharges), the 6 Super Rare Gears remain the competitive standard. The <strong>Damage + Shield</strong> combo is the safest and most effective setup for most aggressive Brawlers.
+      </div>
+    </section>
+
+    <!-- Pro Brawler Builds -->
+    <section id="builds">
+      <div class="section-head">
+        <h2>Pro Brawler <span>Builds</span></h2>
+        <p>Optimal Gadgets, Star Powers, Gears, Hypercharges, and Ranked playstyle breakdowns.</p>
+      </div>
+
+      <div class="builds-grid">
+        <!-- Mortis -->
+        <article class="build-card">
+          <div class="build-banner">
+            <img src="images/mortis.jpg" alt="Mortis" class="brawler-img" />
+            <div class="brawler-meta">
+              <h3>Mortis</h3>
+              <span class="role-tag tag-mythic">Mythic</span>
+              <span class="role-tag tag-role">Assassin</span>
+            </div>
+          </div>
+          <div class="build-body">
+            <div class="build-row">
+              <span class="build-label">Gadget</span>
+              <p><strong>Creature of the Night</strong> (64% pick rate) — Morphs into a swarm of bats to dash quickly toward the target location.</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Star Power</span>
+              <p><strong>Coiled Snake</strong> (70% pick rate) — Charges the long dash 2 seconds faster for constant map pressure.</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Gears</span>
+              <p><strong>Damage</strong> (+15% damage below 50% HP) + <strong>Shield</strong> (900 HP regenerating shield every 10s).</p>
+            </div>
+            <div class="playstyle-box">
+              <strong>Ranked Playstyle:</strong> Flank from side lanes and punish low-HP supports only <em>after</em> enemies burn their escape Gadgets. Never dive head-first into full-ammo tanks.
+            </div>
+          </div>
+        </article>
+
+        <!-- Leon -->
+        <article class="build-card">
+          <div class="build-banner">
+            <img src="images/leon.jpg" alt="Leon" class="brawler-img" />
+            <div class="brawler-meta">
+              <h3>Leon</h3>
+              <span class="role-tag tag-legendary">Legendary</span>
+              <span class="role-tag tag-role">Stealth DPS</span>
+            </div>
+          </div>
+          <div class="build-body">
+            <div class="build-row">
+              <span class="build-label">Gadget</span>
+              <p><strong>Clone Projector</strong> (best for scouting bushes &amp; baiting shots) or <strong>Lollipop Drop</strong> (great team invisibility during Gem Grab countdown).</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Star Power</span>
+              <p><strong>Invisiheal</strong> (1,440 HP/sec during Super for survivability) or <strong>Smoke Trails</strong> (extra speed for aggressive 3v3 flanks).</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Gears</span>
+              <p><strong>Damage</strong> + <strong>Shield</strong> (swap Shield for <strong>Speed</strong> on bushy maps when pairing with Smoke Trails).</p>
+            </div>
+            <div class="playstyle-box">
+              <strong>Ranked Playstyle:</strong> Pick one high-value target before activating Super. Use Clone Projector to check bushes and bait enemy Supers, then disengage immediately after the pick.
+            </div>
+          </div>
+        </article>
+
+        <!-- Edgar -->
+        <article class="build-card">
+          <div class="build-banner">
+            <img src="images/edgar.jpg" alt="Edgar" class="brawler-img" />
+            <div class="brawler-meta">
+              <h3>Edgar</h3>
+              <span class="role-tag tag-epic">Epic</span>
+              <span class="role-tag tag-role">Diver</span>
+            </div>
+          </div>
+          <div class="build-body">
+            <div class="build-row">
+              <span class="build-label">Gadget</span>
+              <p><strong>Let's Fly</strong> (61% pick rate) — Pulls toward the nearest enemy or wall for rapid flanking and reposition plays.</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Star Power &amp; Hypercharge</span>
+              <p><strong>Hard Landing</strong> (1,486–2,980 burst on impact). Hypercharge: <strong>Outburst</strong> (+15% dmg, +24% speed, +15% shield).</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Gears</span>
+              <p><strong>Shield</strong> (+900 HP to survive landing burst) + <strong>Damage</strong> (boosts both DPS and lifesteal under 50% HP).</p>
+            </div>
+            <div class="playstyle-box">
+              <strong>Ranked Playstyle:</strong> Don't jump first. Let teammates initiate the fight, then dive isolated throwers or low-HP targets. Watch your positioning before using Let's Fly.
+            </div>
+          </div>
+        </article>
+
+        <!-- Spike -->
+        <article class="build-card">
+          <div class="build-banner">
+            <img src="images/spike.jpg" alt="Spike" class="brawler-img" />
+            <div class="brawler-meta">
+              <h3>Spike</h3>
+              <span class="role-tag tag-legendary">Legendary</span>
+              <span class="role-tag tag-role">Controller</span>
+            </div>
+          </div>
+          <div class="build-body">
+            <div class="build-row">
+              <span class="build-label">Gadget</span>
+              <p><strong>Life Plant</strong> — Drops a 3,500 HP cactus shield that blocks single-target shots and heals nearby allies for 1,800 HP when destroyed.</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Star Power &amp; Hypercharge</span>
+              <p><strong>Curveball</strong> (curved spikes hard to dodge). Hypercharge: <strong>Blooming Season</strong> (widens Super area to slow whole teams).</p>
+            </div>
+            <div class="build-row">
+              <span class="build-label">Gears</span>
+              <p><strong>Shield</strong> + <strong>Damage</strong> (or swap to <strong>Sticky Spikes</strong> to extend Super slow on narrow choke points).</p>
+            </div>
+            <div class="playstyle-box">
+              <strong>Matchups:</strong> Counters Edgar, Shelly, Colt, and Colette. Struggles against wall-hugging throwers like Sprout and Grom—let teammates pressure those lanes.
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Draft Sheet -->
+    <section id="draft">
+      <div class="section-head">
+        <h2>Best Ranked 3v3 <span>Draft Picks by Mode</span></h2>
+        <p>Use this quick cheat sheet during the pick/ban phase to secure stronger team comps.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Game Mode</th>
+              <th>Top 3 Meta Picks</th>
+              <th>Draft Focus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gem Grab</td>
+              <td>Janet, Surge, Chester (Mortis #5 flex)</td>
+              <td>Mid control + safe gem carrier escape</td>
+            </tr>
+            <tr>
+              <td>Brawl Ball</td>
+              <td>Thunder Frogs, Rey, Vince</td>
+              <td>Burst pressure + wall-break/CC timing</td>
+            </tr>
+            <tr>
+              <td>Heist</td>
+              <td>Melodie, Colette, 8-Bit</td>
+              <td>Sustained safe DPS + defense pivot</td>
+            </tr>
+            <tr>
+              <td>Bounty</td>
+              <td>Thunder Frogs, Brock, Vince</td>
+              <td>Range advantage + star lead protection</td>
+            </tr>
+            <tr>
+              <td>Knockout</td>
+              <td>Rey, Thunder Frogs, Ruby</td>
+              <td>Survival + closing smoke zone control</td>
+            </tr>
+            <tr>
+              <td>Hot Zone</td>
+              <td>Rey, Thunder Frogs, Glowy (Lou / Chuck)</td>
+              <td>Area denial + respawn tempo</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Essential Tips & Guidelines -->
+    <section id="tips">
+      <div class="section-head">
+        <h2>Essential Ranked <span>Tips &amp; Guidelines</span></h2>
+        <p>Core habits that separate stuck ladder players from consistent Legendary &amp; Masters climbers.</p>
+      </div>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-num">1</div>
+          <h3>Win the Draft Before the Match</h3>
+          <p>Avoid blind-picking easily countered assassins like Edgar or Mortis early. Save them for <strong>last pick</strong> when you already know the enemy lacks crowd control (CC) or heavy knockback.</p>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">2</div>
+          <h3>Hold Your Lanes (Don't Group Up)</h3>
+          <p>Stacking two or three players in one lane gives splash Brawlers (like Spike or throwers) free Super charge. Split into Left, Mid, and Right lanes to create crossfire angles.</p>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">3</div>
+          <h3>Count Ammo &amp; Track Gadgets</h3>
+          <p>Before diving an enemy, mentally count their shots. Once they fire 2–3 times or burn their defensive Gadget, that is your 2-second window to push aggressively.</p>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">4</div>
+          <h3>Play Your Life Over Risky Kills</h3>
+          <p>In <strong>Gem Grab</strong>, <strong>Bounty</strong>, and <strong>Knockout</strong>, staying alive at 30% HP behind cover keeps pressure on the map. Backing off to heal is often better than trading 1-for-1.</p>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">5</div>
+          <h3>Invest Coins Wisely</h3>
+          <p>Prioritize maxing <strong>4–6 versatile meta Brawlers</strong> to Power 11 with Hypercharge and optimal Gears instead of spreading coins across 30 Power 8 characters.</p>
+        </div>
+
+        <div class="tip-card">
+          <div class="tip-num">6</div>
+          <h3>Stop After 2 Consecutive Losses</h3>
+          <p>Tilt ruins drafts and positioning. If you drop two Ranked games in a row, take a 15-minute break, review what countered your pick, and queue back in focused.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- US Bonus Reward Apps -->
+    <section id="rewards">
+      <div class="section-head">
+        <h2>Verified Free <span>US Bonus Reward Apps</span></h2>
+        <p>Legit, free-to-use mobile reward apps where US players earn gift cards by trying new games.</p>
+      </div>
+
+      <div class="apps-grid">
+        <div class="app-card">
+          <div class="app-top">
+            <h3>Mistplay</h3>
+            <span class="platform-badge">Android &amp; iOS</span>
+          </div>
+          <ul>
+            <li><strong>How it works:</strong> Discover over 350 mobile games and earn units as you play, level up, and keep daily streaks active.</li>
+            <li><strong>Gift cards:</strong> Amazon, Google Play, Visa, Walmart, and Starbucks.</li>
+            <li><strong>Payout details:</strong> Rewards typically arrive within 48 hours with zero cash-out fees (daily cap $250).</li>
+          </ul>
+        </div>
+
+        <div class="app-card">
+          <div class="app-top">
+            <h3>Rewarded Play</h3>
+            <span class="platform-badge">Android</span>
+          </div>
+          <ul>
+            <li><strong>How it works:</strong> Earn points by reaching milestones in classic mobile titles such as Solitaire, Mahjong, and Yahtzee.</li>
+            <li><strong>Gift cards:</strong> Amazon, Target, Walmart, and Best Buy.</li>
+            <li><strong>Payout details:</strong> Digital gift cards are typically delivered within 48 hours.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="disclaimer">
+        Disclaimer: This is an independent fan-made guide and is not affiliated with, endorsed, or sponsored by Supercell.
+        All game names and trademarks belong to their respective owners.
+      </p>
+      <p>© 2026 Brawl Pro Hub</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
